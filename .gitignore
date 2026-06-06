@@ -1,0 +1,23 @@
+# Ignore all data files
+data
+
+# Ignore common large high-throughput sequencing file formats
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.bai
+*.gff
+*.gtf
+*.fasta
+*.fa
+
+# Ignore temporary files and R language cache
+.Rhistory
+.RData
+.Rproj.user/
+
+# Ignore large result files (keep only the generated figures; do not upload tables and intermediate matrices)
+results/tables/
