@@ -1,5 +1,5 @@
 # Ignore all data files
-data
+data/
 
 # Ignore common large high-throughput sequencing file formats
 *.fastq
@@ -19,5 +19,5 @@ data
 .RData
 .Rproj.user/
 
-# Ignore large result files (keep only the generated figures; do not upload tables and intermediate matrices)
-results/tables/
+# Ignore large result files 
+results/
